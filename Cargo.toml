@@ -100,7 +100,7 @@ clearscreen = "4"
 rand = "0.8"
 secrecy = "0.8"
 thiserror = "2"
-time = { version = "0.3,<0.3.45", features = ["formatting", "macros"] } # 0.3.45 has MSRV 1.83
+time = { version = "0.3, <0.3.45", features = ["formatting", "macros"] } # 0.3.45 has MSRV 1.83
 
 # Macros
 macro_find_and_replace = "1"
